@@ -161,8 +161,10 @@ Update these with actual distances from your property.
 5. **Blue Waters - Room 5**
 
 ### Pricing
-- In season, per person per night sharing: Lagoon View R800, Blue Waters R700, Thesen Island R600, The Heads R600, Loerie R600
-- R900 to R1600 per room per night
+- Room prices are synced from Nightsbridge (property 12320) every day at 05:00 SAST by the
+  `Sync room prices from Nightsbridge` GitHub Action (`scripts/sync_prices.py`)
+- Each room shows "From" its next available night's rate, per person per night sharing
+- Run `python scripts/sync_prices.py --dry-run` to see what it would change
 - All rooms include private bathrooms
 - Various amenities and views
 
