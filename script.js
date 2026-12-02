@@ -228,6 +228,13 @@ document.addEventListener('DOMContentLoaded', function() {
             link_text: link.textContent.trim().slice(0, 100),
             link_location: section ? (section.id || section.className.split(' ')[0]) : 'page'
         });
+        // Google Ads: count a click through to the Nightsbridge booking page as a conversion
+        if (eventName === 'book_click') {
+            gtag('event', 'conversion', {
+                send_to: 'AW-18527638611/i0ARCP395LsdENOo1YJF',
+                transport_type: 'beacon'
+            });
+        }
     });
 
     // Contact form: there is no backend, so compose an email in the visitor's mail app
