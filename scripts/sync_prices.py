@@ -43,6 +43,7 @@ ROOMS = {
     4: "Thesen Island",
     5: "Loerie",
     6: "Blue Waters",
+    7: "Protea",
 }
 
 # Rates outside this range (per person per night) are treated as bad data

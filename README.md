@@ -159,6 +159,7 @@ Update these with actual distances from your property.
 3. **Thesen Island - Room 3**
 4. **Loerie - Room 4**
 5. **Blue Waters - Room 5**
+6. **Protea - Room 7** (cabin with private patio and braai)
 
 ### Pricing
 - Room prices are synced from Nightsbridge (property 12320) every day at 05:00 SAST by the
